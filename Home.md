@@ -1,5 +1,5 @@
 # Simple Video Colorization
-Welcome! This is the Wiki page of Simple Video Colorization.
+Welcome! This is the Wiki page of __SVC__.
 
 ## [Introduction](https://github.com/PaleCosmos/Simple_Video_Colorization/wiki/1.Introduction)
 * Summary
@@ -20,3 +20,10 @@ Welcome! This is the Wiki page of Simple Video Colorization.
 * tkinter
 
 ## Who Are You
+
+
+* **SangHyon Park** [@PaleCosmos](https://github.com/PaleCosmos)</br>
+
+* **JeongAh Eum** [@Jeonga-Eom](https://github.com/Jeonga-Eom)</br>
+
+* **SeongWook Jeon** [@wookdoop2](https://github.com/wookdoop2)</br>
