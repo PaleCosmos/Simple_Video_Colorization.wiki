@@ -1,6 +1,7 @@
 # Simple Video Colorization
 Welcome! This is the Wiki page of __SVC__.
-Youtube Link -> [Click](https://youtu.be/eNTzOYjYTMs)
+
+__Youtube__ Link -> [Click](https://youtu.be/eNTzOYjYTMs)
 
 ## [Introduction](https://github.com/PaleCosmos/Simple_Video_Colorization/wiki/1.Introduction)
 * Summary
